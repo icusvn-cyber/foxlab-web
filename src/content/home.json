@@ -1,0 +1,217 @@
+{
+  "hero": {
+    "eyebrow": [
+      "FOX LAB",
+      "Học viện Kỹ thuật & Phòng Lab Hóa chất Đồ da",
+      "Bảo chứng bởi hệ thống ICUS (Từ 2020)"
+    ],
+    "titleMain": "Đào Tạo Kỹ Thuật Chăm Sóc Giày &",
+    "titleHighlight": "Hóa Chất Đồ Da",
+    "intro": "FOX LAB chuẩn hóa nghề spa giày và túi xách hàng hiệu tại Việt Nam bằng công thức hóa sinh chuẩn pH kết hợp kỹ nghệ thủ công 1 kèm 1 trên sản phẩm thật.",
+    "trustPoints": [
+      "100% Thực hành đồ thật",
+      "Công thức pH độc quyền",
+      "Chuyển giao mở tiệm A–Z"
+    ],
+    "ctaPrimary": "Khám Phá Khóa Học & Hóa Chất",
+    "ctaSecondary": "Tải Khung Giáo Trình PDF",
+    "image": "/images/foxlab_hero_main.jpg",
+    "imageAlt": "Không gian phòng Lab đào tạo và nghiên cứu hóa chất đồ da Fox Lab",
+    "studioTitle": "FOX LAB R&D STUDIO",
+    "studioSub": "TP. Hồ Chí Minh · Hà Nội · www.foxlab.vn",
+    "studioLink": "Xem hóa chất →"
+  },
+  "philosophy": {
+    "eyebrow": "MINDSET · TRIẾT LÝ",
+    "title": "Giữ lại giá trị, không chỉ làm sạch một món đồ.",
+    "intro": "Mỗi đôi giày, mỗi chiếc túi đều mang một câu chuyện. Fox Lab ra đời từ hệ thống ICUS (từ 2020), sau hàng nghìn đơn phục hồi thật. Bài học lớn nhất chúng tôi rút ra: sai một bước hóa chất là hỏng cả một món đồ hiệu.",
+    "principles": [
+      {
+        "title": "Hiểu chất liệu trước khi chạm tay",
+        "text": "Mỗi loại da có độ pH và giới hạn riêng."
+      },
+      {
+        "title": "Hóa chất an toàn cho người làm nghề",
+        "text": "Bảo vệ sức khỏe kỹ thuật viên là kim chỉ nam của chúng tôi."
+      },
+      {
+        "title": "Làm đúng một lần",
+        "text": "Quy trình chuẩn giúp không phải đền bù, không phải làm lại."
+      },
+      {
+        "title": "Bền vững",
+        "text": "Kéo dài tuổi thọ món đồ thay vì vứt bỏ."
+      }
+    ],
+    "values": "Chất lượng · Tận tâm · Uy tín · Bền vững"
+  },
+  "workflow": {
+    "eyebrow": [
+      "HIỂU · QUY TRÌNH CHUẨN LAB",
+      "SOP 5 Bước Chuẩn Hóa",
+      "Bảo Hành Tay Nghề"
+    ],
+    "title": "Quy Trình Phục Hồi & Đào Tạo Kỹ Thuật Đồ Da",
+    "image": "/images/academy-workshop.jpg",
+    "imageAlt": "Học viện đào tạo kỹ thuật Fox Lab",
+    "protocols": [
+      {
+        "tabLabel": "SOP Sneaker & Icy",
+        "title": "Quy Trình Phục Hồi Sneaker & Khử Ố Quang Hóa",
+        "badge": "Chuẩn SOP Sneaker Lab",
+        "description": "Làm sạch sâu bọt sinh học, quang hóa UV khử ố đế 96%, khử khuẩn ozone và phủ màng nano.",
+        "timeEstimate": "24 – 48 giờ",
+        "steps": [
+          {
+            "num": "01",
+            "name": "Soi Quang Phổ & Đo Ẩm",
+            "action": "Kiểm tra độ ẩm đế, phân loại 12 vật liệu (Knit, Mesh, Suede, EVA, Icy) và đo độ pH bề mặt.",
+            "chemical": "Dung dịch test pH chuyên dụng"
+          },
+          {
+            "num": "02",
+            "name": "Bóc Tách Bẩn Sinh Học Khô",
+            "action": "Tạo bọt enzyme đậm đặc FL-BIO-01, chải theo chiều sớ sợi bằng bàn chải lông ngựa, hút ẩm khô lập tức.",
+            "chemical": "FL-BIO-01 Bio Cleaner (pH 7.0)"
+          },
+          {
+            "num": "03",
+            "name": "Quang Hóa Đảo Ngược Oxy Hóa",
+            "action": "Ủ gel quang hóa FL-UNY-02, bọc kín màng co chân không và chiếu buồng UV 365nm đảo ngược sắc vàng.",
+            "chemical": "FL-UNY-02 UV Midsole Gel"
+          },
+          {
+            "num": "04",
+            "name": "Khử Trùng Khí Ozone & Sấy Lạnh",
+            "action": "Đưa vào buồng ozone diệt 99.9% vi khuẩn nấm mốc trong lót giày, sấy lạnh đối lưu bảo toàn form dáng.",
+            "chemical": "Buồng khử khuẩn Ozone -40ppm"
+          },
+          {
+            "num": "05",
+            "name": "Phủ Màng Nano Kỵ Nước & QC",
+            "action": "Phun sương 2 lớp màng nano FL-SHD-05 hiệu ứng lá sen chống bám nước cà phê và dán tem xuất xưởng.",
+            "chemical": "FL-SHD-05 Hydro-Pro Shield"
+          }
+        ]
+      },
+      {
+        "tabLabel": "SOP Túi Hiệu Luxury",
+        "title": "Quy Trình Spa & Vá Cốt Túi Xách Hàng Hiệu",
+        "badge": "Chuẩn SOP Luxury Leather",
+        "description": "Quy chuẩn bảo tồn vân da nguyên bản cho Hermès, Chanel, Dior, Louis Vuitton.",
+        "timeEstimate": "48 – 72 giờ",
+        "steps": [
+          {
+            "num": "01",
+            "name": "Biên Bản Giám Định Vi Điểm",
+            "action": "Chụp macro 4 góc đáy, quai xách và khóa kim loại dưới ánh sáng chuẩn Pantone để xác định lỗi.",
+            "chemical": "Bảng màu quang phổ 200 mã"
+          },
+          {
+            "num": "02",
+            "name": "Làm Sạch Bề Mặt & Xả Dầu Bẩn",
+            "action": "Dùng dung môi dịu nhẹ Prep Deglazer bóc tách lớp dầu nhờn tích tụ mà không làm mất dầu tự nhiên của da.",
+            "chemical": "Fox Lab Leather Prep Solvent"
+          },
+          {
+            "num": "03",
+            "name": "Cấy Cốt & Bả Đàn Hồi Vi Điểm",
+            "action": "Cấy sợi da gia cố góc rách, dùng keo đàn hồi Elast-Filler trám phẳng và tái tạo hoa văn hạt da đồng nhất.",
+            "chemical": "Fox Lab Elast-Filler"
+          },
+          {
+            "num": "04",
+            "name": "Phun Nano Pigment & Sơn Cạnh",
+            "action": "Pha màu quang phổ chuẩn 98% hãng, phun sương Airbrush 0.3mm hạt siêu vi và quét nhiệt 4 lớp sơn viền.",
+            "chemical": "FL-DYE-03 Nano Pigment + Edge Paint"
+          },
+          {
+            "num": "05",
+            "name": "Dưỡng Sáp Carnauba & Khóa Màng",
+            "action": "Massage mỡ chồn tinh khiết và sáp cọ Brazil FL-BLM-04 nuôi dưỡng da mềm mượt, đánh bóng khóa mạ vàng.",
+            "chemical": "FL-BLM-04 Royal Mink Balm"
+          }
+        ]
+      },
+      {
+        "tabLabel": "SOP Giày Tây & Vibram",
+        "title": "Quy Trình Dán Đế Vibram & Đánh Bóng Gương Giày Tây",
+        "badge": "Chuẩn SOP Bespoke Shoemaking",
+        "description": "Kỹ nghệ đánh bóng gương Mirror Glaze chuẩn châu Âu và ép nhiệt đế cao su Vibram Ý.",
+        "timeEstimate": "36 – 48 giờ",
+        "steps": [
+          {
+            "num": "01",
+            "name": "Tháo Sáp Chết & Xử Lý Nếp Nhăn",
+            "action": "Tẩy lớp xi silicon cũ tích tụ, ủ nóng cân bằng sợi da Box Calf trên cây giữ form Shoetree gỗ thông.",
+            "chemical": "Fox Lab Wax Stripper"
+          },
+          {
+            "num": "02",
+            "name": "Mài Đế & Quét Chất Xúc Tác Primer",
+            "action": "Mài nhám đế da thật mép vát 45 độ, quét dung môi hoạt hóa bề mặt gia tăng liên kết phân tử cao su.",
+            "chemical": "Polyurethane Surface Primer"
+          },
+          {
+            "num": "03",
+            "name": "Ép Nhiệt Đế Cao Su Vibram Ý",
+            "action": "Quét keo nhiệt PU FL-ADH-06 2 mặt, sấy kích nhiệt 70°C và ép khuôn nén áp suất 24 giờ không bung hở.",
+            "chemical": "FL-ADH-06 Thermal PU Bond"
+          },
+          {
+            "num": "04",
+            "name": "Nghệ Thuật Đánh Bóng Gương",
+            "action": "Xếp từng lớp sáp cứng Carnauba kết hợp giọt nước lạnh, xoay tròn bằng khăn cotton mịn tạo mũi giày soi gương.",
+            "chemical": "Xi sáp Fox Lab Heritage Wax"
+          },
+          {
+            "num": "05",
+            "name": "Sơn Mép Lề & Hoàn Thiện",
+            "action": "Chuốt cạnh đế và gót bằng sơn bóng chuyên dụng Edge Dressing, xịt dưỡng chống mốc và đóng gói túi nhung.",
+            "chemical": "Edge Dressing + FL-SHD-05"
+          }
+        ]
+      }
+    ],
+    "bottomTitle": "Học viên được đào tạo 1 kèm 1 thành thạo cả 3 bộ quy trình SOP",
+    "bottomText": "Thao tác trực tiếp trên 100% giày Sneaker & Túi xách hàng hiệu thật tại phòng Lab.",
+    "ctaLabel": "Đăng Ký Học Quy Trình Này"
+  },
+  "chemicals": {
+    "eyebrow": "BIẾT · HÓA CHẤT",
+    "title": "6 dòng hóa chất chuẩn pH phòng Lab",
+    "unlockLabel": "Công dụng chi tiết, tỷ lệ pha và cách dùng từng dòng",
+    "unlockNote": "Dành cho người đã mua tài liệu Fox Lab."
+  },
+  "faultCases": {
+    "eyebrow": "BIẾT · 100 TRƯỜNG HỢP LỖI",
+    "title": "100 ca lỗi thật đã gặp và cách xử lý",
+    "intro": "Mỗi ca ghi rõ nguyên nhân, hóa chất đã dùng và tỷ lệ thành công. Biết trước lỗi là tránh được đền bù.",
+    "unlockLabel": "Xem đủ 100 ca: nguyên nhân, hóa chất, cách xử lý",
+    "unlockNote": "Dành cho người đã mua tài liệu Fox Lab."
+  },
+  "students": {
+    "eyebrow": "Học viên Thành công",
+    "eyebrowSub": "hơn 350+ xưởng đã vận hành toàn quốc",
+    "title": "Kết Quả Thực Tế Từ Các Chủ Xưởng Tốt Nghiệp Fox Lab",
+    "certEyebrow": "Bảo chứng năng lực hành nghề",
+    "certTitle": "Chứng Chỉ Fox Lab Certified Technician",
+    "certText": "Cấp sau kỳ thi sát hạch thực hành trên đồ hiệu thật. Mã số chứng chỉ được lưu trữ trực tuyến, đi kèm quyền lợi nhập hóa chất giá sỉ trọn đời.",
+    "certBenefits": [
+      "Tra cứu mã số kỹ thuật viên online",
+      "Chiết khấu 30–40% hóa chất Fox Lab",
+      "Hỗ trợ xử lý ca khó 24/7 cùng Master Lab",
+      "Cập nhật công nghệ mới miễn phí"
+    ]
+  },
+  "ganBo": {
+    "eyebrow": "GẮN BÓ LÂU DÀI",
+    "title": "Học nghề, mở tiệm và đồng hành cùng Fox Lab",
+    "ctaLabel": "Nhắn Zalo tư vấn"
+  },
+  "footer": {
+    "about": "Bảo chứng kỹ thuật từ hệ sinh thái chăm sóc đồ hiệu ICUS (Thành lập 2020).",
+    "address": "586 Nguyễn Đình Chiểu, Q.3, TP.HCM · 43 Ngõ 40 Tô Vĩnh Diện, Hà Nội"
+  },
+  "unlockCta": "Xem thêm · Mua tài liệu qua Zalo"
+}

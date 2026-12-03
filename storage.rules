@@ -1,0 +1,33 @@
+rules_version = '2';
+// Luật bảo mật Firebase Storage cho ảnh tải lên từ chế độ sửa của foxlab.vn.
+// Lần đầu dán luật này, Firebase sẽ hỏi cấp quyền cho Storage đọc Firestore (để kiểm tra danh sách nhân viên): bấm đồng ý.
+service firebase.storage {
+  match /b/{bucket}/o {
+    function signedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+    function myEmail() {
+      return request.auth.token.email.lower();
+    }
+    function isEditor() {
+      return signedIn() && (
+        myEmail() in ['icusvn@gmail.com']
+        || (firestore.exists(/databases/(default)/documents/config/editors)
+            && myEmail() in firestore.get(/databases/(default)/documents/config/editors).data.emails)
+      );
+    }
+
+    match /uploads/{file} {
+      allow read: if true;
+      // Chỉ ảnh thường (không nhận SVG), tối đa 5MB, không cho ghi đè/xoá ảnh cũ từ web.
+      allow create: if isEditor()
+        && request.resource.size < 5 * 1024 * 1024
+        && request.resource.contentType.matches('image/(jpeg|png|webp|gif|avif)');
+      allow update, delete: if false;
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -18,3 +18,15 @@
     font-variant-numeric: tabular-nums;
   }
 }
+
+/* ── Chế độ sửa nội dung (chỉ chủ web thấy) ── */
+.cms-text {
+  outline: 1px dashed rgba(255, 94, 20, 0.6);
+  outline-offset: 2px;
+  border-radius: 2px;
+  cursor: text;
+  min-width: 1ch;
+}
+.cms-text:hover { outline-style: solid; background: rgba(255, 94, 20, 0.08); }
+.cms-text:focus { outline: 2px solid #ff5e14; background: rgba(255, 94, 20, 0.12); }
+.cms-img { outline: 3px dashed #ff5e14; outline-offset: -3px; cursor: copy; }

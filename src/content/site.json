@@ -1,0 +1,93 @@
+{
+  "seo": {
+    "title": "Fox Lab - Đào tạo Kỹ thuật Chăm sóc Giày & Hóa chất Đồ da",
+    "description": "Học viện đào tạo kỹ thuật chăm sóc giày chuyên nghiệp và cung cấp giải pháp hóa chất chuyên dụng hàng đầu cho ngành đồ da tại Việt Nam.",
+    "shareImage": "/images/foxlab_hero_main.jpg"
+  },
+  "logo": "/logo.jpg",
+  "name": "FOX LAB",
+  "fullName": "Fox Lab Academy & Chemical Solutions",
+  "tagline": "Đào tạo kỹ thuật chăm sóc giày & Cung cấp giải pháp hóa chất chuyên dụng cho ngành đồ da",
+  "established": "2020",
+  "parentEcosystem": "ICUS Care & Restoration Ecosystem",
+  "facebookUrl": "https://www.facebook.com/profile.php?id=61594878101291",
+  "website": "www.foxlab.vn",
+  "hotlines": [
+    "098 794 0077",
+    "0325 442 8778"
+  ],
+  "emails": [
+    "icusvn@gmail.com",
+    "contact@foxlab.vn"
+  ],
+  "labStations": [
+    {
+      "title": "Buồng Quang Hóa UV & Ozone",
+      "sub": "Khử ố đế Icy 96% · Tiệt trùng 99.9%",
+      "image": "/images/foxlab_hero_main.jpg"
+    },
+    {
+      "title": "Trạm Súng Phun Airbrush Nano",
+      "sub": "Hạt màu siêu vi · Giữ 100% vân da thật",
+      "image": "/images/course-bags.jpg"
+    },
+    {
+      "title": "Phòng Pha Màu Quang Phổ Pantone",
+      "sub": "200+ công thức màu Hermès, Chanel, Dior",
+      "image": "/images/course-leather.jpg"
+    },
+    {
+      "title": "Xưởng Thực Hành 1 Kèm 1",
+      "sub": "100% thao tác trực tiếp trên đồ hiệu thật",
+      "image": "/images/academy-workshop.jpg"
+    }
+  ],
+  "branches": [
+    {
+      "city": "TP. Hồ Chí Minh",
+      "address": "586 Nguyễn Đình Chiểu, Phường 4, Quận 3, TP.HCM",
+      "type": "Trụ sở chính & Lab Đào tạo Miền Nam",
+      "phone": "098 794 0077",
+      "hours": "08:30 - 19:30 (T2 - CN)",
+      "image": "/images/branch-hcm-q3.svg"
+    },
+    {
+      "city": "TP. Thủ Đức",
+      "address": "12 Đường 12 Trần Não, Phường An Khánh, TP. Thủ Đức",
+      "type": "Xưởng Kỹ Thuật & Thực Hành Custom",
+      "phone": "098 794 0077",
+      "hours": "09:00 - 18:30 (T2 - T7)",
+      "image": "/images/branch-hcm-td.svg"
+    },
+    {
+      "city": "Hà Nội",
+      "address": "43 Ngõ 40 Tô Vĩnh Diện, Quận Thanh Xuân, Hà Nội",
+      "type": "Trung tâm Đào tạo & Phân phối Miền Bắc",
+      "phone": "0325 442 8778",
+      "hours": "08:30 - 19:00 (T2 - CN)",
+      "image": "/images/branch-hn.svg"
+    }
+  ],
+  "stats": [
+    {
+      "value": "1,200+",
+      "label": "Học viên tốt nghiệp",
+      "sub": "Trong & ngoài nước"
+    },
+    {
+      "value": "350+",
+      "label": "Spa đồ hiệu chuyển giao",
+      "sub": "Vận hành hiệu quả"
+    },
+    {
+      "value": "28+",
+      "label": "Hóa chất độc quyền",
+      "sub": "Chuẩn pH phòng Lab"
+    },
+    {
+      "value": "99.2%",
+      "label": "Mở tiệm & có việc ngay",
+      "sub": "Bảo hành tay nghề"
+    }
+  ]
+}
