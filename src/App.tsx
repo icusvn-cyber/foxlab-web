@@ -15,10 +15,12 @@ import { RoiCalculator } from './components/RoiCalculator';
 import { GanBoSection } from './components/GanBoSection';
 import { Footer } from './components/Footer';
 import { ConsultationModal } from './components/ConsultationModal';
-import { FOXLAB_INFO } from './data/foxlabData';
+import { useContent } from './cms/ContentContext';
 import { Phone, MessageCircle } from 'lucide-react';
+import { AdminBar } from './cms/AdminBar';
 
 export default function App() {
+  const FOXLAB_INFO = useContent().site;
   const [modalOpen, setModalOpen] = useState(false);
   const [consultationIntent, setConsultationIntent] = useState<string>('Tư vấn khóa học');
 
@@ -67,6 +69,9 @@ export default function App() {
         onClose={() => setModalOpen(false)}
         defaultIntent={consultationIntent}
       />
+
+      {/* Thanh quản trị nội dung (chỉ hiện khi mở /?admin) */}
+      <AdminBar />
 
       {/* Fast Contact Action Buttons */}
       <aside aria-label="Liên hệ nhanh" className="fixed bottom-5 right-5 z-40 flex items-center gap-2">

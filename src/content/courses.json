@@ -1,0 +1,224 @@
+{
+  "items": [
+    {
+      "id": "course-sneaker-pro",
+      "title": "Chăm Sóc & Vệ Sinh Sneaker Chuyên Sâu",
+      "badge": "Khóa Nền Tảng",
+      "tagline": "Làm chủ quy trình giặt khô enzyme, khử ố đế UV và phủ nano kỵ nước.",
+      "duration": "6 ngày · 48 giờ",
+      "level": "Cơ bản đến Chuyên nghiệp",
+      "format": "Thực hành 1-1 tại Lab",
+      "price": "7.500.000 đ",
+      "originalPrice": "9.000.000 đ",
+      "image": "/images/course-sneaker.jpg",
+      "popular": true,
+      "description": "Thực hành 100% trên sneaker thật (Jordan, Yeezy, Balenciaga). Nắm vững kỹ thuật làm sạch sâu không biến dạng form và khử ố đế Icy chuẩn 96%.",
+      "modules": [
+        {
+          "title": "01. Phân loại 12 chất liệu Sneaker & Chuẩn pH",
+          "description": "Nhận diện Knit, Mesh, Suede, Nubuck, Boost, EVA và chọn hóa chất an toàn.",
+          "hours": "8 giờ"
+        },
+        {
+          "title": "02. Deep-Cleaning & Kiểm soát ẩm độ",
+          "description": "Vệ sinh chi tiết từng bộ phận bằng bọt sinh học không cần ngâm nước.",
+          "hours": "12 giờ"
+        },
+        {
+          "title": "03. Quang hóa Khử Ố Vàng Đế (Unyellowing)",
+          "description": "Ứng dụng gel FL-UNY-02 và buồng UV 365nm đảo ngược oxy hóa cao su.",
+          "hours": "12 giờ"
+        },
+        {
+          "title": "04. Khử khuẩn Ozone, Phủ Nano & QC Đóng gói",
+          "description": "Sấy diệt nấm UV-C, phủ màng chống thấm lá sen và kiểm định bàn giao.",
+          "hours": "16 giờ"
+        }
+      ],
+      "highlights": [
+        "Thực hành trực tiếp trên 15+ đôi sneaker cao cấp",
+        "Tặng Bộ Kit Fox Lab Starter trị giá 2.500.000đ",
+        "Cấp chứng chỉ Fox Lab Certified Technician",
+        "Học lại miễn phí không giới hạn nếu chưa tự tin"
+      ],
+      "equipmentIncluded": [
+        "Bộ bàn chải lông ngựa, lông heo & cước đồng",
+        "Dung dịch Bio-Enzyme 500ml & Gel khử ố UV 250g",
+        "Bình tạo bọt Foam Dispenser & Khăn Microfiber"
+      ]
+    },
+    {
+      "id": "course-leather-shoes",
+      "title": "Spa Giày Da Cao Cấp & Dán Đế Vibram",
+      "badge": "Nghệ Nhân Giày Tây",
+      "tagline": "Chuyên sâu Oxford, Loafer, Chelsea Boots: dưỡng da, đánh bóng gương và dán đế Ý.",
+      "duration": "10 ngày · 80 giờ",
+      "level": "Nâng cao",
+      "format": "Lớp tối đa 4 học viên",
+      "price": "14.500.000 đ",
+      "originalPrice": "17.000.000 đ",
+      "image": "/images/course-leather.jpg",
+      "popular": true,
+      "description": "Chinh phục phân khúc thượng lưu: tẩy sáp cặn, dưỡng mỡ chồn, đánh bóng gương Mirror Glaze (Glaçage) và dán đế bảo vệ Vibram không bung keo.",
+      "modules": [
+        {
+          "title": "01. Cấu trúc biểu bì da Veg-tan, Box Calf & Cordovan",
+          "description": "Kiểm tra độ thẩm thấu và tẩy lớp sáp chết lâu năm không làm khô da.",
+          "hours": "20 giờ"
+        },
+        {
+          "title": "02. Dưỡng sâu Mỡ chồn & Sáp cọ Carnauba",
+          "description": "Phục hồi độ đàn hồi, xử lý nhăn gãy và tái tạo ánh bóng tự nhiên.",
+          "hours": "20 giờ"
+        },
+        {
+          "title": "03. Nghệ thuật Đánh Bóng Gương (Mirror Glaze)",
+          "description": "Kỹ thuật xếp lớp sáp cứng và nước lạnh tạo mũi giày soi gương.",
+          "hours": "20 giờ"
+        },
+        {
+          "title": "04. Dán đế Vibram Ý & Sơn mép lề (Edge Dressing)",
+          "description": "Mài đế, ép keo nhiệt PU 70°C và hoàn thiện viền gót sắc nét.",
+          "hours": "20 giờ"
+        }
+      ],
+      "highlights": [
+        "Làm chủ kỹ thuật Mirror Shine chuẩn châu Âu",
+        "Quy trình ép nhiệt đế Vibram bảo hành 12 tháng",
+        "Tặng bộ Xi sáp Fox Lab Heritage Carnauba",
+        "Kết nối nguồn khách hàng thực tế từ hệ thống ICUS"
+      ],
+      "equipmentIncluded": [
+        "Bộ xi sáp & kem dưỡng Fox Lab Polish Trio",
+        "Bàn chải lông dê đánh bóng siêu mịn",
+        "Keo nhiệt PU FL-ADH-06 & Đế mẫu Vibram Italy"
+      ]
+    },
+    {
+      "id": "course-luxury-bags",
+      "title": "Phục Hồi & Spa Túi Xách Hàng Hiệu",
+      "badge": "Chuyên Gia Luxury",
+      "tagline": "Xử lý toàn diện túi Hermès, Chanel, Dior, LV: vá góc, sơn viền và pha màu nano.",
+      "duration": "14 ngày · 112 giờ",
+      "level": "Chuyên gia hàng hiệu",
+      "format": "Kèm cặp 1-1 trực tiếp",
+      "price": "22.000.000 đ",
+      "originalPrice": "26.000.000 đ",
+      "image": "/images/course-bags.jpg",
+      "description": "Giải quyết các ca khó giá trị cao: rách góc đáy, chảy viền mép, bạc màu da Caviar/Lambskin và đánh bóng khóa kim loại mạ vàng.",
+      "modules": [
+        {
+          "title": "01. Đặc tính da Togo, Epsom, Caviar, Lambskin & Canvas",
+          "description": "Phân tích cấu trúc hạt vân và quy chuẩn an toàn cho từng nhà mốt.",
+          "hours": "24 giờ"
+        },
+        {
+          "title": "02. Vá vi điểm, Bả góc rách & Sơn cạnh nhiệt 4 lớp",
+          "description": "Dùng keo Elast-Filler đàn hồi và sơn viền chống chảy dính khí hậu ẩm.",
+          "hours": "32 giờ"
+        },
+        {
+          "title": "03. Pha màu Quang phổ Pantone & Phun Airbrush Nano",
+          "description": "Cân tỷ lệ màu chuẩn 98% hãng, phun sương siêu mịn giữ nguyên vân da.",
+          "hours": "36 giờ"
+        },
+        {
+          "title": "04. Đánh bóng & Phủ Ceramic phụ kiện Kim loại",
+          "description": "Tẩy xước răm khóa mạ vàng/bạc và khóa màng chống oxy hóa.",
+          "hours": "20 giờ"
+        }
+      ],
+      "highlights": [
+        "Thực hành trực tiếp trên các dòng túi hiệu thật",
+        "Sở hữu công thức 200+ mã màu túi hiệu thịnh hành",
+        "Tặng máy phun sơn Airbrush độ phân giải cao",
+        "Cố vấn trực tiếp trọn đời qua nhóm Master Lab"
+      ],
+      "equipmentIncluded": [
+        "Súng phun sơn Airbrush chuyên dụng",
+        "Hộp bả da đàn hồi Elast-Filler & Bộ sơn cạnh Edge Paint",
+        "Bộ màu gốc Nano-Pigment 12 sắc thái cơ bản"
+      ]
+    },
+    {
+      "id": "course-patina-custom",
+      "title": "Nghệ Thuật Pha Màu, Nhuộm Patina & Custom",
+      "badge": "Sáng Tạo Độc Bản",
+      "tagline": "Nhuộm loang màu nghệ thuật Pháp/Ý và vẽ cá nhân hóa trên đồ da cao cấp.",
+      "duration": "8 ngày · 64 giờ",
+      "level": "Nghệ nhân Custom",
+      "format": "Studio Workshop",
+      "price": "11.000.000 đ",
+      "originalPrice": "13.500.000 đ",
+      "image": "/images/course-patina.jpg",
+      "description": "Biến giày da mộc hoặc túi xách thành tác phẩm độc bản với hiệu ứng Museum Calf, cẩm thạch Marble, vân gỗ cổ thụ và khóa màu chống lem.",
+      "modules": [
+        {
+          "title": "01. Lý thuyết Màu học & Thuốc nhuộm thẩm thấu gốc cồn",
+          "description": "Làm chủ bánh xe màu sắc và tốc độ thẩm thấu trên da Veg-tan.",
+          "hours": "16 giờ"
+        },
+        {
+          "title": "02. Hiệu ứng Classic Fade, Marble & Vân gỗ nghệ thuật",
+          "description": "Tạo chiều sâu quang học 3 tầng màu bằng cọ và mút biển tự nhiên.",
+          "hours": "28 giờ"
+        },
+        {
+          "title": "03. Kỹ thuật Khóa màu Fixative & Hoàn thiện bề mặt",
+          "description": "Bảo vệ màu nhuộm bền bỉ, kháng nước mưa và mồ hôi tuyệt đối.",
+          "hours": "20 giờ"
+        }
+      ],
+      "highlights": [
+        "Hoàn thành 2 tác phẩm Patina hoàn chỉnh mang về",
+        "Tặng bộ thuốc nhuộm Fox Lab Dye Spectrum 8 màu",
+        "Làm chủ kỹ thuật vẽ Monogram cá nhân hóa"
+      ],
+      "equipmentIncluded": [
+        "Set 8 chai cồn nhuộm thẩm thấu Fox Lab",
+        "Dung dịch khóa màu Color Fixative & Cọ mỹ thuật"
+      ]
+    },
+    {
+      "id": "course-franchise-startup",
+      "title": "Khởi Nghiệp & Setup Trọn Gói Spa Đồ Hiệu",
+      "badge": "Chủ Doanh Nghiệp",
+      "tagline": "Chuyển giao toàn diện Kỹ thuật, Máy móc, Quy trình QC và Marketing thu hút khách giàu.",
+      "duration": "21 ngày + 3 tháng hỗ trợ",
+      "level": "Chủ Spa / Nhà đầu tư",
+      "format": "Trọn gói Kỹ thuật & Vận hành",
+      "price": "38.000.000 đ",
+      "originalPrice": "45.000.000 đ",
+      "image": "/images/academy-workshop.jpg",
+      "popular": true,
+      "description": "Giải pháp từ A-Z để mở tiệm spa giày & túi hiệu sinh lời ngay. Đào tạo cả chủ và nhân sự, tặng gói hóa chất mở xưởng và đồng hành khai trương.",
+      "modules": [
+        {
+          "title": "01. Đào tạo toàn bộ Kỹ thuật Sneaker + Giày Tây + Túi Hiệu",
+          "description": "Nắm trọn 3 mảng dịch vụ cốt lõi cho bạn và 1 kỹ thuật viên đi kèm.",
+          "hours": "120 giờ"
+        },
+        {
+          "title": "02. Bản vẽ Mặt bằng Xưởng & Danh mục Máy móc giá gốc",
+          "description": "Tối ưu luồng vận hành, tủ sấy Ozone, buồng UV và bàn hút mùi.",
+          "hours": "20 giờ"
+        },
+        {
+          "title": "03. Quy trình Tiếp nhận, Bảng giá & Marketing High-Ticket",
+          "description": "Mẫu biên bản soi lỗi chống đền bù và chiến lược nội dung Before/After.",
+          "hours": "20 giờ"
+        }
+      ],
+      "highlights": [
+        "Miễn phí học kèm cho 01 nhân sự kỹ thuật của tiệm",
+        "Tặng gói hóa chất & vật tư mở xưởng trị giá 8.000.000đ",
+        "Chiết khấu sỉ hóa chất lên đến 40% trọn đời",
+        "Cấp biển hiệu đối tác Fox Lab Certified Workshop"
+      ],
+      "equipmentIncluded": [
+        "Trọn bộ 12 dòng hóa chất phòng Lab quy cách xưởng",
+        "Bộ quy trình SOP, phần mềm biên nhận & kho video 4K"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "name": "Nguyễn Thành Nam",
+      "location": "Hà Nội",
+      "role": "Chủ xưởng The Kicks Lab · Khóa K14",
+      "image": "/images/academy-workshop.jpg",
+      "metric": "75 triệu / tháng",
+      "comment": "Nhờ công thức Bio-Enzyme và quy trình UV của Fox Lab, tiệm mình xử lý 35 đôi/ngày cực kỳ an tâm, không còn nỗi lo bung keo hay phai màu."
+    },
+    {
+      "name": "Trần Thảo Ly",
+      "location": "TP. Hồ Chí Minh",
+      "role": "Chuyên gia Luxury Bag Care · Khóa K18",
+      "image": "/images/course-bags.jpg",
+      "metric": "Lợi nhuận > 45 triệu",
+      "comment": "Kỹ thuật pha màu Pantone và phun Airbrush tại Fox Lab giúp mình tự tin nhận phục hồi túi Chanel, Hermès với biên lợi nhuận trên 70%."
+    },
+    {
+      "name": "Lê Hoàng Dũng",
+      "location": "Đà Nẵng",
+      "role": "Chủ Bespoke Shoe Spa · Khóa K22",
+      "image": "/images/course-leather.jpg",
+      "metric": "Hoàn vốn sau 75 ngày",
+      "comment": "Fox Lab hỗ trợ từ bản vẽ mặt bằng, máy móc đến hóa chất giá sỉ. Chỉ sau 2.5 tháng khai trương tại Đà Nẵng mình đã thu hồi đủ vốn."
+    }
+  ]
+}

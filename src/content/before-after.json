@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "case-1",
+      "title": "Khử Ố Quang Hóa Đế Icy Air Jordan 1",
+      "brand": "Nike Jordan",
+      "itemType": "Sneaker Đế Icy",
+      "problem": "Đế cao su trong suốt ngả vàng đục do oxy hóa, thân da bám bẩn ố đen.",
+      "solution": "Làm sạch khô bằng bọt Bio-Enzyme FL-BIO-01, ủ gel FL-UNY-02 trong buồng quang hóa UV 3 giờ.",
+      "chemicalsUsed": [
+        "FL-BIO-01 Bio Cleaner",
+        "FL-UNY-02 UV Gel",
+        "FL-SHD-05 Nano Shield"
+      ],
+      "turnaroundTime": "24 giờ",
+      "beforeImg": "/images/ba-sneaker-before.jpg",
+      "afterImg": "/images/ba-sneaker-after.jpg",
+      "technicianNotes": "Độ trong suốt khôi phục 96%, cao su giữ nguyên độ đàn hồi êm ái."
+    },
+    {
+      "id": "case-2",
+      "title": "Tái Tạo 4 Góc Rách & Phun Màu Túi Chanel Classic",
+      "brand": "Chanel Paris",
+      "itemType": "Túi Da Lambskin",
+      "problem": "4 góc đáy bị mài rách lộ cốt, bề mặt da cừu khô rạn và phai màu ánh đen.",
+      "solution": "Bả góc bằng keo đàn hồi Elast-Filler, phun 3 lớp sương Nano-Pigment FL-DYE-03 và dưỡng sáp Carnauba.",
+      "chemicalsUsed": [
+        "Fox Lab Elast-Filler",
+        "FL-DYE-03 Nano Pigment",
+        "FL-BLM-04 Royal Balm"
+      ],
+      "turnaroundTime": "72 giờ",
+      "beforeImg": "/images/course-bags.jpg",
+      "afterImg": "/images/course-bags.jpg",
+      "technicianNotes": "Góc túi căng phẳng tự nhiên, giữ trọn độ phồng mềm mại của ô trần trám."
+    },
+    {
+      "id": "case-3",
+      "title": "Nhuộm Patina Hổ Phách & Dán Đế Vibram Giày Oxford",
+      "brand": "Bespoke Shoe",
+      "itemType": "Giày Tây Veg-Tan",
+      "problem": "Bề mặt da mộc xỉn màu đơn điệu, đế da nguyên bản bị mòn trơn trượt.",
+      "solution": "Tẩy lớp finish cũ, nhuộm loang 3 tầng màu Amber Tobacco, đánh bóng gương mũi giày và ép nhiệt đế Vibram Ý.",
+      "chemicalsUsed": [
+        "Fox Lab Alcohol Dye",
+        "FL-BLM-04 Carnauba",
+        "FL-ADH-06 Thermal PU"
+      ],
+      "turnaroundTime": "48 giờ",
+      "beforeImg": "/images/course-leather.jpg",
+      "afterImg": "/images/course-patina.jpg",
+      "technicianNotes": "Chiều sâu màu sắc sang trọng, mũi giày bóng gương và đế Vibram bám đường tuyệt đối."
+    }
+  ]
+}

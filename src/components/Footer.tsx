@@ -1,5 +1,6 @@
 import React from 'react';
-import { FOXLAB_INFO } from '../data/foxlabData';
+import { T, Img } from '../cms/Editable';
+import { useContent } from '../cms/ContentContext';
 import { Phone, Mail, MapPin, ExternalLink, ArrowUp } from 'lucide-react';
 
 interface FooterProps {
@@ -7,6 +8,7 @@ interface FooterProps {
 }
 
 export const Footer: React.FC<FooterProps> = () => {
+  const FOXLAB_INFO = useContent().site;
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -19,8 +21,8 @@ export const Footer: React.FC<FooterProps> = () => {
           {/* Brand */}
           <div className="lg:col-span-4 space-y-3">
             <div className="flex items-center gap-3">
-              <img
-                src="/logo.jpg"
+              <Img
+                p="site.logo"
                 alt="Fox Lab"
                 referrerPolicy="no-referrer"
                 className="w-10 h-10 rounded-lg object-contain bg-black border border-white/15 p-0.5"
@@ -30,7 +32,7 @@ export const Footer: React.FC<FooterProps> = () => {
               </span>
             </div>
             <p className="text-xs text-zinc-400 leading-relaxed max-w-sm">
-              {FOXLAB_INFO.tagline}. Bảo chứng kỹ thuật từ hệ sinh thái chăm sóc đồ hiệu ICUS (Thành lập 2020).
+              <T p="site.tagline" />. <T p="home.footer.about" />
             </p>
             <div className="flex items-center gap-3 pt-1 text-xs">
               <a
@@ -59,7 +61,7 @@ export const Footer: React.FC<FooterProps> = () => {
             <h4 className="font-bold text-white font-display">Liên Hệ Trực Tiếp</h4>
             <div className="flex items-start gap-2">
               <MapPin className="w-3.5 h-3.5 text-[#FF5E14] shrink-0 mt-0.5" />
-              <span>586 Nguyễn Đình Chiểu, Q.3, TP.HCM · 43 Ngõ 40 Tô Vĩnh Diện, Hà Nội</span>
+              <T p="home.footer.address" />
             </div>
             <div className="flex items-center gap-2">
               <Phone className="w-3.5 h-3.5 text-[#FF5E14] shrink-0" />
@@ -74,7 +76,7 @@ export const Footer: React.FC<FooterProps> = () => {
         </div>
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-          <p>© {FOXLAB_INFO.established}–2026 FOX LAB Vietnam. All rights reserved.</p>
+          <p>© {FOXLAB_INFO.established}–{new Date().getFullYear()} FOX LAB Vietnam. All rights reserved.</p>
           <button
             onClick={scrollToTop}
             className="flex items-center gap-1.5 text-zinc-400 hover:text-white transition-colors cursor-pointer"

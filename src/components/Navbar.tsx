@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, ExternalLink } from 'lucide-react';
-import { FOXLAB_INFO } from '../data/foxlabData';
+import { useContent } from '../cms/ContentContext';
 
 interface NavbarProps {
   onOpenConsultation: (intent?: string) => void;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
+  const FOXLAB_INFO = useContent().site;
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 

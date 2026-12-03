@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { FOXLAB_INFO, COURSES } from '../data/foxlabData';
+import { useContent } from '../cms/ContentContext';
+import type { Course } from '../types';
 import { 
   X, 
   Sparkles, 
@@ -24,6 +25,9 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
   onClose,
   defaultIntent = 'Tư vấn khóa học'
 }) => {
+  const content = useContent();
+  const FOXLAB_INFO = content.site;
+  const COURSES = content.courses.items as Course[];
   const [fullName, setFullName] = useState('');
   const [phone, setPhone] = useState('');
   const [city, setCity] = useState('TP. Hồ Chí Minh');

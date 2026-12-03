@@ -1,0 +1,66 @@
+{
+  "materials": [
+    {
+      "id": "mat-calfskin",
+      "name": "Da Bê & Da Trơn (Box Calf / Smooth)",
+      "description": "Túi Chanel, Hermès, giày tây Oxford, Loafer.",
+      "icon": "Sparkles"
+    },
+    {
+      "id": "mat-suede",
+      "name": "Da Lộn & Nubuck (Suede / Velvet)",
+      "description": "Bề mặt tuyết nhung nhạy cảm nước và dầu mỡ.",
+      "icon": "Feather"
+    },
+    {
+      "id": "mat-canvas-knit",
+      "name": "Vải Canvas & Dệt Knit Sneaker",
+      "description": "Sneaker Jordan, Yeezy, vải Monogram LV/Gucci.",
+      "icon": "Layers"
+    },
+    {
+      "id": "mat-caviar",
+      "name": "Da Hạt Ép (Caviar / Epsom / Saffiano)",
+      "description": "Da dập vân nổi cần bảo toàn kết cấu hạt.",
+      "icon": "ShieldCheck"
+    },
+    {
+      "id": "mat-patent",
+      "name": "Da Bóng Tráng Gương (Patent Leather)",
+      "description": "Dễ bị ố loang màu (color transfer) và xỉn bóng.",
+      "icon": "Sun"
+    }
+  ],
+  "issues": [
+    {
+      "id": "issue-yellowing",
+      "name": "Đế Ố Vàng & Oxy Hóa Cao Su",
+      "severity": "moderate",
+      "commonIn": "Sneaker trắng, đế Icy, Boost"
+    },
+    {
+      "id": "issue-fading",
+      "name": "Bạc Màu, Sờn Góc & Trầy Xước",
+      "severity": "moderate",
+      "commonIn": "Góc túi hiệu, mũi giày, quai xách"
+    },
+    {
+      "id": "issue-cracking",
+      "name": "Rạn Nứt Sâu & Chảy Viền Cạnh",
+      "severity": "severe",
+      "commonIn": "Nếp gấp giày tây, viền túi xách"
+    },
+    {
+      "id": "issue-mold",
+      "name": "Ẩm Mốc Lâu Năm & Ám Mùi Hôi",
+      "severity": "moderate",
+      "commonIn": "Đồ da bảo quản tủ kín ẩm"
+    },
+    {
+      "id": "issue-unglued",
+      "name": "Bung Keo Đế & Mòn Đế Cần Dán Vibram",
+      "severity": "mild",
+      "commonIn": "Sneaker lâu năm, đế da giày tây"
+    }
+  ]
+}

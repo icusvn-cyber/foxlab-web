@@ -1,0 +1,36 @@
+rules_version = '2';
+// Luật bảo mật Firestore cho foxlab.vn.
+// Ai cũng đọc được nội dung đã xuất bản; chỉ email trong danh sách mới được ghi.
+// Muốn thêm người sửa: thêm email vào danh sách dưới đây VÀ trong src/cms/ContentContext.tsx (ADMIN_EMAILS).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email.lower() in ['icusvn@gmail.com'];
+    }
+    function validPayload() {
+      return request.resource.data.keys().hasOnly(['data', 'updatedAt', 'updatedBy'])
+        && request.resource.data.data is map
+        && request.resource.data.updatedBy == request.auth.token.email;
+    }
+
+    // Nội dung đang hiển thị trên web
+    match /site/content {
+      allow read: if true;
+      allow write: if isAdmin() && validPayload();
+
+      // Lịch sử các lần lưu (để khôi phục khi sửa nhầm). Không cho sửa/xoá lịch sử.
+      match /history/{id} {
+        allow read: if isAdmin();
+        allow create: if isAdmin() && validPayload();
+        allow update, delete: if false;
+      }
+    }
+
+    // Mọi thứ khác: khoá
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
