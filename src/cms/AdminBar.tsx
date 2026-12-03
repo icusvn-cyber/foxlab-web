@@ -11,6 +11,7 @@ export const AdminBar: React.FC = () => {
   const fileRef = useRef<HTMLInputElement>(null);
   const pendingPath = useRef<string | null>(null);
   const [hoverBox, setHoverBox] = useState<DOMRect | null>(null);
+  const [showEditors, setShowEditors] = useState(false);
 
   const imgAt = (x: number, y: number) =>
     document.elementsFromPoint(x, y).find((el) => el instanceof HTMLImageElement && el.dataset.cmsImg) as
@@ -102,6 +103,7 @@ export const AdminBar: React.FC = () => {
       </div>
     )}
     <div data-cms-bar className={box + ' p-3'}>
+      {showEditors && cms.isOwner && <EditorsPanel onClose={() => setShowEditors(false)} />}
       <input
         ref={fileRef}
         type="file"
@@ -128,6 +130,11 @@ export const AdminBar: React.FC = () => {
           <button className={btn + ' bg-white/10 hover:bg-white/20'} disabled={!cms.dirty || cms.status === 'saving'} onClick={cms.discard}>
             Huỷ thay đổi
           </button>
+          {cms.isOwner && (
+            <button className={btn + ' bg-white/10 hover:bg-white/20'} onClick={() => setShowEditors((v) => !v)}>
+              Người sửa
+            </button>
+          )}
           <button className={btn + ' bg-white/5 hover:bg-white/10 text-zinc-400'} onClick={cms.exit}>
             Thoát
           </button>
@@ -135,5 +142,80 @@ export const AdminBar: React.FC = () => {
       </div>
     </div>
     </>
+  );
+};
+
+/** Chỉ chủ web thấy: thêm/xoá email nhân viên được phép sửa nội dung. */
+const EditorsPanel: React.FC<{ onClose: () => void }> = ({ onClose }) => {
+  const cms = useCms();
+  const [list, setList] = useState<string[]>(cms.editors);
+  const [input, setInput] = useState('');
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const changed = JSON.stringify(list) !== JSON.stringify(cms.editors);
+
+  const add = () => {
+    const e = input.trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) return setMsg({ ok: false, text: 'Email chưa đúng định dạng.' });
+    if (list.includes(e)) return setMsg({ ok: false, text: 'Email này đã có trong danh sách.' });
+    setList([...list, e]);
+    setInput('');
+    setMsg(null);
+  };
+
+  const saveList = async () => {
+    setBusy(true);
+    try {
+      await cms.saveEditors(list);
+      setMsg({ ok: true, text: 'Đã lưu danh sách người sửa.' });
+    } catch (e) {
+      setMsg({ ok: false, text: 'Lưu không thành công: ' + (e as Error).message });
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <div className="mb-3 p-3 rounded-xl bg-black/40 border border-white/10">
+      <div className="flex items-center justify-between mb-2">
+        <div className="font-bold text-white">Người được phép sửa</div>
+        <button className="text-xs text-zinc-400 hover:text-white cursor-pointer" onClick={onClose}>Đóng ✕</button>
+      </div>
+      <div className="text-xs text-zinc-400 mb-2">
+        Nhân viên đăng nhập bằng đúng email Google này sẽ sửa được chữ và ảnh, nhưng không thêm/xoá được người khác.
+      </div>
+      <ul className="space-y-1 mb-2">
+        <li className="flex items-center justify-between text-xs px-2 py-1.5 rounded bg-white/5">
+          <span>{cms.user?.email} <span className="text-zinc-500">(chủ web)</span></span>
+        </li>
+        {list.map((e) => (
+          <li key={e} className="flex items-center justify-between text-xs px-2 py-1.5 rounded bg-white/5">
+            <span>{e}</span>
+            <button className="text-red-400 hover:text-red-300 cursor-pointer" onClick={() => setList(list.filter((x) => x !== e))}>
+              Xoá
+            </button>
+          </li>
+        ))}
+      </ul>
+      <div className="flex gap-2">
+        <input
+          type="email"
+          value={input}
+          onChange={(e) => setInput(e.target.value)}
+          onKeyDown={(e) => e.key === 'Enter' && add()}
+          placeholder="email-nhan-vien@gmail.com"
+          className="flex-1 min-w-0 px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-sm text-white placeholder:text-zinc-500"
+        />
+        <button className="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-sm font-semibold cursor-pointer" onClick={add}>Thêm</button>
+        <button
+          className="px-3 py-2 rounded-lg bg-[#FF5E14] hover:bg-[#e04f0c] text-white text-sm font-semibold cursor-pointer disabled:opacity-50"
+          disabled={!changed || busy}
+          onClick={saveList}
+        >
+          {busy ? 'Đang lưu…' : 'Lưu danh sách'}
+        </button>
+      </div>
+      {msg && <div className={'text-xs mt-2 ' + (msg.ok ? 'text-emerald-400' : 'text-red-400')}>{msg.text}</div>}
+    </div>
   );
 };

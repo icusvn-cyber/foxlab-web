@@ -1,6 +1,6 @@
 // Các chức năng chỉ dùng khi chủ web vào chế độ sửa (tải riêng, khách thường không phải tải).
 import { getAuth, GoogleAuthProvider, signInWithPopup, signInWithCredential, signOut, onAuthStateChanged, connectAuthEmulator, type Auth, type User } from 'firebase/auth';
-import { doc, setDoc, collection, addDoc, serverTimestamp } from 'firebase/firestore/lite';
+import { doc, getDoc, setDoc, collection, addDoc, serverTimestamp } from 'firebase/firestore/lite';
 import { getStorage, ref, uploadBytes, getDownloadURL, connectStorageEmulator, type FirebaseStorage } from 'firebase/storage';
 import { getApp, CONTENT_DOC, HISTORY_COLLECTION } from './firebase';
 import { firestore } from './remote';
@@ -70,4 +70,16 @@ async function shrinkImage(file: File, max: number, quality: number): Promise<Bl
   canvas.getContext('2d')!.drawImage(bmp, 0, 0, canvas.width, canvas.height);
   const out = await new Promise<Blob | null>((res) => canvas.toBlob(res, 'image/webp', quality));
   return out && out.size < file.size ? out : file;
+}
+
+// Danh sách email nhân viên được phép sửa (chỉ chủ web được ghi, xem firestore.rules).
+const EDITORS_DOC = ['config', 'editors'] as const;
+
+export async function loadEditors(): Promise<string[]> {
+  const snap = await getDoc(doc(firestore(), ...EDITORS_DOC));
+  return snap.exists() ? ((snap.data().emails as string[]) ?? []) : [];
+}
+
+export async function saveEditors(emails: string[]) {
+  await setDoc(doc(firestore(), ...EDITORS_DOC), { emails, updatedAt: serverTimestamp() });
 }

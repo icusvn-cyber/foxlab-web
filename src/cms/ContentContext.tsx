@@ -4,8 +4,10 @@ import { DEFAULT_CONTENT, type Content } from '../content';
 import { deepMerge, getIn, setIn } from './paths';
 import { firebaseEnabled } from './config';
 
-// Email được phép sửa nội dung. Phải khớp với danh sách trong firestore.rules và storage.rules.
-export const ADMIN_EMAILS = ['icusvn@gmail.com'];
+// Chủ web: luôn được sửa và là người duy nhất được thêm/xoá người sửa.
+// Phải khớp với danh sách trong firestore.rules và storage.rules.
+export const OWNER_EMAILS = ['icusvn@gmail.com'];
+// Người sửa khác (nhân viên) do chủ web tự thêm trên trang, lưu ở Firestore config/editors.
 
 type Status = 'idle' | 'saving' | 'saved' | 'error';
 
@@ -16,6 +18,9 @@ interface Ctx {
   adminRequested: boolean;
   user: User | null;
   isAdmin: boolean;
+  isOwner: boolean;
+  editors: string[];
+  saveEditors: (emails: string[]) => Promise<void>;
   dirty: boolean;
   status: Status;
   error: string | null;
@@ -41,6 +46,8 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
   const [user, setUser] = useState<User | null>(null);
   const [status, setStatus] = useState<Status>('idle');
   const [error, setError] = useState<string | null>(null);
+  const [allowed, setAllowed] = useState(false);
+  const [editors, setEditors] = useState<string[]>([]);
   const [adminRequested] = useState(wantsAdmin);
   const adminMod = useRef<typeof import('./admin') | null>(null);
 
@@ -69,7 +76,8 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
     return () => unsub?.();
   }, [adminRequested, loadAdmin]);
 
-  const isAdmin = !!user?.email && ADMIN_EMAILS.includes(user.email.toLowerCase());
+  const isOwner = !!user?.email && OWNER_EMAILS.includes(user.email.toLowerCase());
+  const isAdmin = !!user && allowed;
   const editing = draft !== null && isAdmin;
   const content = editing ? draft! : published;
   const dirty = editing && draft !== published;
@@ -87,11 +95,17 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
       const m = await loadAdmin();
       let u = m.auth().currentUser;
       if (!u) u = (await m.signInWithGoogle()).user;
-      if (!u.email || !ADMIN_EMAILS.includes(u.email.toLowerCase())) {
-        setError(`Tài khoản ${u.email ?? ''} không có quyền sửa nội dung.`);
+      const email = (u.email ?? '').toLowerCase();
+      const owner = OWNER_EMAILS.includes(email);
+      // Nhân viên: đọc được danh sách người sửa nghĩa là có quyền (luật Firestore chỉ cho người trong danh sách đọc).
+      const list = await m.loadEditors().catch(() => null);
+      if (!owner && !(list ?? []).includes(email)) {
+        setError(`Tài khoản ${u.email ?? ''} không có quyền sửa nội dung. Hãy nhờ chủ web thêm email này.`);
         await m.logout();
         return;
       }
+      setEditors(list ?? []);
+      setAllowed(true);
       setDraft(published);
     } catch (e) {
       setError('Đăng nhập không thành công: ' + (e as Error).message);
@@ -126,6 +140,7 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
   const exit = useCallback(async () => {
     if (dirty && !window.confirm('Có thay đổi chưa lưu. Thoát và bỏ các thay đổi này?')) return;
     setDraft(null);
+    setAllowed(false);
     setStatus('idle');
     const m = await loadAdmin();
     await m.logout();
@@ -147,6 +162,16 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
     [loadAdmin, set]
   );
 
+  const saveEditors = useCallback(
+    async (emails: string[]) => {
+      const clean = [...new Set(emails.map((e) => e.trim().toLowerCase()).filter(Boolean))];
+      const m = await loadAdmin();
+      await m.saveEditors(clean);
+      setEditors(clean);
+    },
+    [loadAdmin]
+  );
+
   const value = useMemo<Ctx>(
     () => ({
       content,
@@ -155,6 +180,9 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
       adminRequested,
       user,
       isAdmin,
+      isOwner,
+      editors,
+      saveEditors,
       dirty,
       status,
       error,
@@ -165,7 +193,7 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
       exit,
       uploadImageFor,
     }),
-    [content, editing, adminRequested, user, isAdmin, dirty, status, error, set, startEditing, save, discard, exit, uploadImageFor]
+    [content, editing, adminRequested, user, isAdmin, isOwner, editors, saveEditors, dirty, status, error, set, startEditing, save, discard, exit, uploadImageFor]
   );
 
   return <ContentCtx.Provider value={value}>{children}</ContentCtx.Provider>;
