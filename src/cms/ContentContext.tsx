@@ -6,7 +6,7 @@ import { firebaseEnabled } from './config';
 
 // Chủ web: luôn được sửa và là người duy nhất được thêm/xoá người sửa.
 // Phải khớp với danh sách trong firestore.rules và storage.rules.
-export const OWNER_EMAILS = ['icusvn@gmail.com', 'nguyenthilien1927@gmail.com'];
+export const OWNER_EMAILS = ['icusvn@gmail.com', 'nguyenthilien1927@gmail.com', 'ntklinh0510@gmail.com'];
 // Người sửa khác (nhân viên) do chủ web tự thêm trên trang, lưu ở Firestore config/editors.
 
 type Status = 'idle' | 'saving' | 'saved' | 'error';

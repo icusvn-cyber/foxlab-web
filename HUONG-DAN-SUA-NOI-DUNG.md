@@ -19,7 +19,7 @@ Mỗi lần Lưu, một bản sao được cất vào lịch sử (Firestore `si
 Nhân viên **không** thấy nút "Người sửa" và không thể tự thêm người. Mỗi lần lưu đều ghi lại email người sửa.
 
 ## Lưu ý
-- Chủ web (icusvn@gmail.com, nguyenthilien1927@gmail.com) được khai báo cứng trong `firestore.rules`, `storage.rules` và `src/cms/ContentContext.tsx` (`OWNER_EMAILS`). Danh sách nhân viên lưu ở Firestore `config/editors`.
+- Chủ web (icusvn@gmail.com, nguyenthilien1927@gmail.com, ntklinh0510@gmail.com) được khai báo cứng trong `firestore.rules`, `storage.rules` và `src/cms/ContentContext.tsx` (`OWNER_EMAILS`). Danh sách nhân viên lưu ở Firestore `config/editors`.
 - Nội dung gốc nằm trong `src/content/*.json`. Bản sửa trên web được lưu trên Firebase và được ưu tiên hiển thị.
 - **Không** xuất code từ Google AI Studio đè lên GitHub nữa, vì sẽ mất các thay đổi về cấu trúc này.
 - Bản hiện tại sửa được chữ và ảnh có sẵn; chưa thêm/xoá được mục (ví dụ thêm 1 hoá chất mới).
