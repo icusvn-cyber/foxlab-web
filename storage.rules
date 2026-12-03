@@ -11,7 +11,7 @@ service firebase.storage {
     }
     function isEditor() {
       return signedIn() && (
-        myEmail() in ['icusvn@gmail.com']
+        myEmail() in ['icusvn@gmail.com', 'nguyenthilien1927@gmail.com', 'ntklinh0510@gmail.com']
         || (firestore.exists(/databases/(default)/documents/config/editors)
             && myEmail() in firestore.get(/databases/(default)/documents/config/editors).data.emails)
       );
