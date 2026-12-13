@@ -15,8 +15,8 @@
     ],
     "ctaPrimary": "Khám Phá Khóa Học & Hóa Chất",
     "ctaSecondary": "Tải Khung Giáo Trình PDF",
-    "image": "/images/foxlab_hero_main.jpg",
-    "imageAlt": "Không gian phòng Lab đào tạo và nghiên cứu hóa chất đồ da Fox Lab",
+    "image": "/images/foxlab-ky-thuat-vien-chai-giay.jpg",
+    "imageAlt": "Kỹ thuật viên Fox Lab đang chải vệ sinh giày sneaker",
     "studioTitle": "FOX LAB R&D STUDIO",
     "studioSub": "TP. Hồ Chí Minh · Hà Nội · www.foxlab.vn",
     "studioLink": "Xem hóa chất →"
@@ -52,8 +52,8 @@
       "Bảo Hành Tay Nghề"
     ],
     "title": "Quy Trình Phục Hồi & Đào Tạo Kỹ Thuật Đồ Da",
-    "image": "/images/academy-workshop.jpg",
-    "imageAlt": "Học viện đào tạo kỹ thuật Fox Lab",
+    "image": "/images/foxlab-xuong-dao-tao.jpg",
+    "imageAlt": "Xưởng đào tạo kỹ thuật Fox Lab",
     "protocols": [
       {
         "tabLabel": "SOP Sneaker & Icy",
